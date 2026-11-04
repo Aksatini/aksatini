@@ -1,12 +1,6 @@
-<h1 align="center">✨ Hey, eu sou a Aksatini ✨</h1>
+<h1 align="center">✨ Hey, eu sou a Sat ✨</h1>
 
 <p align="center">
-🚀 Desenvolvedora | 🎨 Criadora | 🤖 Tech Lover  
-</p>
-
-<p align="center">
-Construindo ideias, códigos e artes que conectam tecnologia, criatividade e comunidade 💜
-</p>
 
 ---
 
